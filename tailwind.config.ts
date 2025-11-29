@@ -81,6 +81,10 @@ export default {
           busy: "rgb(239 68 68)",
           offline: "rgb(156 163 175)",
         },
+        terracotta: {
+          DEFAULT: "hsl(var(--terracotta) / <alpha-value>)",
+          foreground: "hsl(var(--terracotta-foreground) / <alpha-value>)",
+        },
       },
       fontFamily: {
         sans: ["var(--font-sans)"],
