@@ -1,0 +1,79 @@
+Personal Portfolio Website - Requirements
+Design Aesthetic:
+Soft, muted color palette with an olive/sage green background (hex code: #C9CBAE)
+Clean, minimal interface with generous white space
+Tile/card-based layout with smooth transitions and hover effects
+Modern, contemporary design with subtle animations
+Responsive design that works on mobile and desktop
+Navigation:
+Fixed/floating navigation tabs at the top: About, Work, Contact
+Smooth scroll or fade transitions between sections
+Clean typography with good hierarchy
+Active tab should be visually indicated
+
+About Page
+Layout:
+Hero section with profile picture placeholder (rounded rectangle)
+Introductory paragraph/tagline beside the photo
+Grid/tile layout but with a single tile with the following subsections. I might add tiles below or to side later.
+Subsections:
+What I'm doing right now
+Where I'm from
+What I used to do
+What I do now
+Where I'm at now
+What I enjoy working on
+
+Work Page
+Layout:
+Grid/tile layout (2 columns on desktop, 2 on tablet, 1 on mobile)
+Mix of company experiences and personal projects in the same grid
+All tiles should have consistent sizing and spacing
+Company Tiles (4 total):
+Verusen
+Blue Yonder
+Corva
+o9 Solutions
+Project Tiles:
+Projects should be visually distinguished from company tiles with a colored border (suggest a complementary accent color like a muted terracotta #CC8B65)
+Tile Content:
+Company/project name
+Brief one-line description or tagline
+Section with screenshot
+Hover effect showing "View Details" or similar
+Detail View (when tile is clicked): When a user clicks any tile (company or project), show a detailed view with:
+Back/close button to return to grid
+Company/Project name and logo placeholder
+My Role: [text area]
+Tools: [list/tags of technologies used]
+Timeline: [dates]
+Description: [detailed paragraph about the work]
+Context: [additional background or impact]
+Interaction:
+Clicking a tile should Navigate to a dedicated detail page with routin
+
+
+
+Contact Page
+Layout:
+Simple, centered design
+Minimal and functional
+Sections:
+1. Email Section:
+Contact heading
+Email contact form (Name, Email, Message fields + Send button),
+Brief text : "Get in touch"
+2. Social Media Section:
+Heading: "Watch Me Run"
+Strava icon/link with accompanying text
+Email icon/link as alternative contact method
+Icons should be styled consistently with soft, minimal aesthetic
+
+Technical Requirements
+All placeholder content should use Lorem ipsum text and placeholder images
+Color Palette Guidance
+Background: Soft olive/sage (#E8E5DA)
+Card backgrounds: Slightly lighter or white with subtle transparency
+Text: Dark charcoal or warm black for good contrast
+Accent/Border for Projects: Muted terracotta (#CC8B65)
+Interactive elements: Subtle hover states with slight color shifts
