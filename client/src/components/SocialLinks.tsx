@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
-import { SiStrava } from "react-icons/si";
+import { SiStrava, SiLinkedin } from "react-icons/si";
 import { Mail } from "lucide-react";
 
 interface SocialLink {
@@ -16,6 +16,12 @@ const socialLinks: SocialLink[] = [
     label: "Strava",
     href: "#",
     description: "Follow my runs",
+  },
+  {
+    icon: <SiLinkedin className="w-6 h-6 text-[#0A66C2]" />,
+    label: "LinkedIn",
+    href: "#",
+    description: "Connect with me",
   },
   {
     icon: <Mail className="w-6 h-6" />,
